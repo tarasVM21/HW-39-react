@@ -1,0 +1,15 @@
+.bar {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+.bar button {
+  background: white;
+  border: 1px solid #d5d9fa;
+  color: #3834a9;
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-weight: 650;
+}

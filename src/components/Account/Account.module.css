@@ -1,0 +1,82 @@
+.card {
+  margin: clamp(14px, 5vh, 60px) auto;
+  width: min(94%, 440px);
+  background: white;
+  border-radius: 26px;
+  padding: clamp(22px, 6vw, 36px);
+  box-shadow: 0 16px 70px #4434ac18;
+}
+.card h1 {
+  font-size: clamp(28px, 6vw, 36px);
+  letter-spacing: -1.45px;
+}
+.card p {
+  color: #576683;
+  margin: 10px 0 20px;
+}
+.card form,
+.card label {
+  display: grid;
+  gap: 15px;
+}
+.card label {
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.card input,
+.card button {
+  border: 1px solid #dbe1ef;
+  border-radius: 12px;
+  padding: 13px;
+  font-size: 16px;
+  min-width: 0;
+  width: 100%;
+  font-weight: 400;
+}
+.card button {
+  background: #4736c7;
+  border-color: #4736c7;
+  color: white;
+  font-weight: 700;
+}
+.card a {
+  color: #4031b9;
+  font-weight: 650;
+}
+.card p:last-of-type {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 22px;
+}
+.card small {
+  display: block;
+  color: #637087;
+  line-height: 1.55;
+  border-top: 1px solid #eaeaf6;
+  padding-top: 14px;
+}
+.icon {
+  display: flex;
+  margin-bottom: 20px;
+}
+.icon span {
+  font-size: 23px;
+  border: 2px solid white;
+  margin-left: -5px;
+  color: #4035ae;
+  background: #e0e1fc;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+}
+.icon span:nth-child(2) {
+  background: #b3f0e2;
+  color: #176357;
+}
+.icon span:nth-child(3) {
+  background: #ffe5bd;
+  color: #934d15;
+}
